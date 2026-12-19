@@ -1,113 +1,33 @@
 <div align="center">
 
-<img src="./assets/crishbit-hero.gif" width="100%" alt="CRISHBIT — animated red terminal banner" />
+<img src="assets/header.svg" width="100%" alt="CRISH" />
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-crishBit-0b0b0d?style=flat-square&logo=github&logoColor=white)](https://github.com/crishBit)
-[![X](https://img.shields.io/badge/X-@hycrish-0b0b0d?style=flat-square&logo=x&logoColor=white)](https://x.com/hycrish)
-[![Mail](https://img.shields.io/badge/MAIL-shoutingu%40gmail.com-0b0b0d?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:shoutingu@gmail.com)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=FF2D3D&center=true&vCenter=true&width=640&lines=%24+git+commit+-m+%22building+cool+apps%22;%24+flutter+run+--release;%24+coffee+--refill+--now;%24+echo+%22open+for+new+projects%22" alt="typing" />
+</a>
 
 </div>
 
----
+<img src="assets/gitlog.svg" width="100%" alt="about" />
 
-<div align="center">
-  <img src="./assets/statue-pfp.jpg" width="118" alt="Crish's Greek statue profile picture" />
-  <h2>Crish <code>/ crishBit</code></h2>
-  <p><code>B.Tech CSE</code> · <code>Builder</code> · <code>Learning by making</code></p>
-</div>
+<img src="assets/stack.svg" width="100%" alt="stack" />
 
-## `01 / about`
+<img src="https://raw.githubusercontent.com/crishBit/crishBit/output/stats.svg" width="100%" alt="stats" />
 
-```console
-crish@github:~$ cat about.txt
+<img src="https://raw.githubusercontent.com/crishBit/crishBit/output/streak.svg" width="100%" alt="streak" />
 
-I'm Crish — a computer science student interested in how things
-work under the hood. I like building projects, experimenting with
-code, and learning by making my own versions of things.
+<img src="https://raw.githubusercontent.com/crishBit/crishBit/output/github-contribution-grid-snake-red.svg" width="100%" alt="snake" />
 
-CURRENTLY:
-  > training a GPT-style language model from scratch
-  > learning ML, deep learning & transformer internals
-  > building apps with Flutter + Firebase
-  > exploring Linux, networking, systems & creative coding
-
-MINDSET:
-  understand it → build it → break it → make it better
-```
-
-## `02 / git log --graph`
-
-```text
-●  HEAD -> main
-│
-├─ [AI]      training a small GPT-style LLM from scratch
-├─ [BUILD]   developing CampusOS with Flutter + Firebase
-├─ [SYSTEMS] exploring Linux, networking and low-level concepts
-├─ [CODE]    writing Python, C and JavaScript experiments
-└─ [LEARN]   going deeper into ML, neural nets and transformers
-```
-
-## `03 / stack`
+<img src="https://raw.githubusercontent.com/crishBit/crishBit/output/projects.svg" width="100%" alt="projects" />
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,js,dart,flutter,pytorch,tensorflow, numpy,git,github,linux,firebase,vscode&theme=dark&perline=7" alt="Technology stack" />
+<a href="mailto:shoutingu@gmail.com"><img src="https://img.shields.io/badge/mail-shoutingu%40gmail.com-FF2D3D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0506" /></a>
+<a href="https://x.com/hycrish"><img src="https://img.shields.io/badge/x-%40hycrish-FF2D3D?style=for-the-badge&logo=x&logoColor=white&labelColor=0A0506" /></a>
+<a href="https://github.com/crishBit"><img src="https://img.shields.io/badge/github-crishBit-FF2D3D?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0506" /></a>
 
-</div>
+<br/><br/>
 
-<details>
-<summary><code>stack --verbose</code></summary>
-<br/>
-
-| Area | Working with |
-|:--|:--|
-| Languages | Python · C · JavaScript · Dart |
-| AI / ML | NumPy · Pandas · PyTorch · Jupyter |
-| App development | Flutter · Firebase |
-| Environment | Linux · Git · GitHub · VS Code |
-| Exploring | Transformers · LLM training · Networking |
-
-</details>
-
-## `04 / stats`
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=crishBit&show_icons=true&hide_border=true&bg_color=050506&title_color=ff343f&icon_color=ff343f&text_color=e7dddd&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crishBit&layout=compact&hide_border=true&bg_color=050506&title_color=ff343f&text_color=e7dddd" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=crishBit&theme=dark&hide_border=true&background=050506&ring=ff343f&fire=ff343f&currStreakLabel=ff343f&sideLabels=e7dddd&dates=888888" />
-
-</div>
-
-## `05 / contribution activity`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=crishBit&bg_color=050506&color=e7dddd&line=ff343f&point=ff777f&area=true&hide_border=true" width="100%" />
-
-<img src="https://raw.githubusercontent.com/crishBit/crishBit/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake" />
-
-</div>
-
-## `06 / projects`
-
-| Project | What it is |
-|:--|:--|
-| **Personal LLM** | Training a GPT-style language model from scratch to understand the full pipeline. |
-| **CampusOS** | A multi-college campus app built with Flutter and Firebase. |
-| **Experiments** | Small tools and experiments around Python, systems, networking and creative code. |
-
----
-
-<div align="center">
-
-```text
-$ echo "still learning. still building. still shipping."
-```
-
-<sub>Made by Crish · <a href="https://github.com/crishBit">github.com/crishBit</a></sub>
+<img src="https://komarev.com/ghpvc/?username=crishBit&label=PROFILE+VIEWS&color=ff2d3d&style=flat-square&labelColor=0a0506" alt="views" />
 
 </div>
