@@ -1,104 +1,130 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="CRISH" />
+<!-- Replace `ofstark` below if your GitHub username changes. -->
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:080808,50:240707,100:080808&text=CRIS&fontColor=ff3b3b&fontSize=72&fontAlignY=48&desc=building%20things%20that%20probably%20shouldn't%20exist&descAlignY=72&descSize=14&stroke=ff3030&strokeWidth=1" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=FF2D3D&center=true&vCenter=true&width=640&lines=%24+git+commit+-m+%22building+cool+apps%22;%24+flutter+run+--release;%24+coffee+--refill+--now;%24+echo+%22open+for+new+projects%22" alt="typing" />
-</a>
+<img src="./assets/statue-pfp.jpg" width="132" alt="My statue profile picture" />
+
+### `whoami`
+
+**Cris** · `@ofstark`
+
+`B.Tech CSE student` · `builder` · `curious by default`
+
+[![GitHub](https://img.shields.io/badge/GitHub-ofstark-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/ofstark)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-111111?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/aryanjnt/)
+[![Email](https://img.shields.io/badge/Email-say_hello-111111?style=flat-square&logo=microsoftoutlook&logoColor=0078D4)](mailto:crishfuz@outlook.com)
 
 </div>
 
-<br/>
+---
+
+## <img src="https://img.shields.io/badge/01-ABOUT-ff3030?style=flat-square" />
+
+```bash
+$ whoami
+Cris — a CSE student who likes understanding how things work
+by taking them apart, rebuilding them, and occasionally breaking them.
+
+$ current_focus
+→ Learning the internals of machine learning and LLMs
+→ Training a small GPT-style language model from scratch
+→ Building apps, tools, and experiments
+→ Exploring systems, Linux, networking, and creative coding
+
+$ philosophy
+Build first. Understand deeply. Make it interesting.
+```
+
+## <img src="https://img.shields.io/badge/02-RECENT_LOG-ff3030?style=flat-square" />
+
+```text
+● HEAD → main
+│
+├─ building   a GPT-style language model from scratch
+├─ exploring  machine learning, neural networks & transformers
+├─ developing Flutter apps with Firebase
+├─ experimenting with Python, C, Linux & networking
+└─ learning    by making things instead of collecting tutorials
+```
+
+## <img src="https://img.shields.io/badge/03-STACK-ff3030?style=flat-square" />
+
+<div align="center">
+
+| LANGUAGES | AI / DATA | TOOLS & PLATFORMS |
+|:---:|:---:|:---:|
+| ![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB) | ![PyTorch](https://img.shields.io/badge/PyTorch-111111?style=for-the-badge&logo=pytorch&logoColor=EE4C2C) | ![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032) |
+| ![C](https://img.shields.io/badge/C-111111?style=for-the-badge&logo=c&logoColor=A8B9CC) | ![NumPy](https://img.shields.io/badge/NumPy-111111?style=for-the-badge&logo=numpy&logoColor=013243) | ![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=FCC624) |
+| ![Dart](https://img.shields.io/badge/Dart-111111?style=for-the-badge&logo=dart&logoColor=0175C2) | ![Pandas](https://img.shields.io/badge/Pandas-111111?style=for-the-badge&logo=pandas&logoColor=150458) | ![Firebase](https://img.shields.io/badge/Firebase-111111?style=for-the-badge&logo=firebase&logoColor=FFCA28) |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E) | ![Jupyter](https://img.shields.io/badge/Jupyter-111111?style=for-the-badge&logo=jupyter&logoColor=F37626) | ![Flutter](https://img.shields.io/badge/Flutter-111111?style=for-the-badge&logo=flutter&logoColor=02569B) |
+
+</div>
+
+## <img src="https://img.shields.io/badge/04-CURRENT_BUILDS-ff3030?style=flat-square" />
 
 <table>
 <tr>
-<td width="280" valign="top" align="center">
-  <img src="assets/avatar.gif" width="260" alt="avatar" />
+<td width="50%" valign="top">
+
+### `01 / personal-llm`
+
+Training a small GPT-2-style language model from scratch.
+
+- Learning the full training pipeline
+- Working with tokenization and large text datasets
+- Focused on understanding the internals, not just calling an API
+
 </td>
-<td valign="top">
-  <img src="assets/gitlog.svg" width="100%" alt="about" />
+<td width="50%" valign="top">
+
+### `02 / CampusOS`
+
+A multi-college campus app built with Flutter and Firebase.
+
+- College-specific academic spaces
+- Student profiles and digital identity
+- Shared social features across campuses
+
 </td>
 </tr>
 </table>
 
-<br/>
-
-### 🟥 stack &nbsp;`ls ~/stack | wc -l`
+## <img src="https://img.shields.io/badge/05-GITHUB_STATS-ff3030?style=flat-square" />
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=dart,flutter,js,ts,react,nodejs,python,firebase,postgres,docker,figma,git,vscode,html,css&perline=8&theme=dark" alt="stack" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ofstark&show_icons=true&hide_border=true&bg_color=080808&title_color=ff3b3b&icon_color=ff3b3b&text_color=e6e6e6&ring_color=ff3b3b" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ofstark&layout=compact&hide_border=true&bg_color=080808&title_color=ff3b3b&text_color=e6e6e6" />
+
+<img width="95%" src="https://streak-stats.demolab.com?user=ofstark&theme=dark&hide_border=true&background=080808&ring=ff3b3b&fire=ff3b3b&currStreakLabel=ff3b3b" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ofstark&bg_color=080808&color=e6e6e6&line=ff3030&point=ff7777&area=true&hide_border=true" />
 
 </div>
 
-<br/>
-
-### 🟥 stats &nbsp;`gh api user --jq .stats`
+## <img src="https://img.shields.io/badge/06-CONTRIBUTION_GRID-ff3030?style=flat-square" />
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=crishBit&show_icons=true&hide_border=false&border_color=FF2D3D&bg_color=0A0506&title_color=FF2D3D&text_color=F5E6E8&icon_color=FF2D3D&ring_color=FF2D3D&include_all_commits=true&count_private=true" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crishBit&layout=compact&hide_border=false&border_color=FF2D3D&bg_color=0A0506&title_color=FF2D3D&text_color=F5E6E8" alt="languages" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=crishBit&background=0A0506&border=FF2D3D&ring=FF2D3D&fire=FF2D3D&currStreakNum=FFFFFF&currStreakLabel=FF6B6B&sideNums=FFFFFF&sideLabels=FF6B6B&dates=9B4A50" alt="streak" />
+<img src="https://github.com/ofstark/ofstark/blob/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%" />
 
 </div>
 
-<br/>
+> If the snake image does not appear, enable the contribution-snake GitHub Action in this profile repository first.
 
-### 🟥 activity &nbsp;`git log --since="1 month ago"`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=crishBit&bg_color=0A0506&color=FF6B6B&line=FF2D3D&point=FFFFFF&area=true&area_color=FF2D3D&hide_border=true&radius=10" alt="activity graph" width="100%" />
-
-</div>
-
-<br/>
-
-### 🟥 contributions &nbsp;`snake --eat commits`
+---
 
 <div align="center">
-
-<!-- Needs the snake.yml workflow (see .github/workflows/snake.yml) -->
-<img src="https://raw.githubusercontent.com/crishBit/crishBit/output/github-contribution-grid-snake-red.svg" alt="snake" width="100%" />
-
-</div>
-
-<br/>
-
-### 🟥 projects &nbsp;`gh repo list --pinned`
-
-<!-- Replace REPO_ONE / REPO_TWO with your real repo names -->
-<div align="center">
-
-<a href="https://github.com/crishBit/REPO_ONE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=crishBit&repo=REPO_ONE&bg_color=0A0506&border_color=FF2D3D&title_color=FF2D3D&text_color=F5E6E8&icon_color=FF2D3D" alt="project one" /></a>
-<a href="https://github.com/crishBit/REPO_TWO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=crishBit&repo=REPO_TWO&bg_color=0A0506&border_color=FF2D3D&title_color=FF2D3D&text_color=F5E6E8&icon_color=FF2D3D" alt="project two" /></a>
-
-</div>
-
-<br/>
-
-### 🟥 contact &nbsp;`cat ~/.contact`
-
-<div align="center">
-
-<a href="mailto:shoutingu@gmail.com"><img src="https://img.shields.io/badge/mail-shoutingu%40gmail.com-FF2D3D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0506" /></a>
-<a href="https://x.com/hycrish"><img src="https://img.shields.io/badge/x-%40hycrish-FF2D3D?style=for-the-badge&logo=x&logoColor=white&labelColor=0A0506" /></a>
-<a href="https://github.com/crishBit"><img src="https://img.shields.io/badge/github-crishBit-FF2D3D?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0506" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=crishBit&label=PROFILE+VIEWS&color=ff2d3d&style=flat-square&labelColor=0a0506" alt="views" />
-
-<br/>
 
 ```text
- >>> while alive: eat(); sleep(); code(); repeat()
+// still learning. still building. still shipping.
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2D3D,100:3A0A12&height=120&section=footer" width="100%" />
+**“The best way to learn how something works is to build your own version.”**
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:ff3030,100:080808&section=footer" width="100%" />
+
+<sub>Made with curiosity, caffeine, and too many terminal tabs.</sub>
 
 </div>
