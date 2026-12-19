@@ -1,99 +1,107 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,100:0072ff&height=180&section=header&text=Hello%20World!&fontSize=60&fontColor=0b0f19&animation=fadeIn&fontAlignY=38" width="100%"/>
-
-```text
-   ____ ____  ___ ____  _   _
-  / ___|  _ \|_ _/ ___|| | | |
- | |   | |_) || |\___ \| |_| |
- | |___|  _ < | | ___) |  _  |
-  \____|_| \_\___|____/|_| |_|
-```
+<img src="assets/banner.svg" width="100%" alt="CRISH" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=600&lines=%3E+Freelance+App+Developer;%3E+Building+apps+that+people+actually+use;%3E+Turning+coffee+into+code+%E2%98%95;%3E+Open+to+new+projects+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=FF2D3D&center=true&vCenter=true&width=640&lines=%24+git+commit+-m+%22building+cool+apps%22;%24+flutter+run+--release;%24+coffee+--refill+--now;%24+echo+%22open+for+new+projects%22" alt="typing" />
 </a>
 
 </div>
 
----
+<br/>
 
-```text
-┌──────────────────────────────────────────────────────┐
-│  root@github:~$ whoami                               │
-│  > freelance app developer                           │
-│                                                      │
-│  root@github:~$ cat status.txt                       │
-│  > [██████████████░░░░░░] 70% caffeinated            │
-│  > [████████████████████] 100% motivated             │
-│  > [████████░░░░░░░░░░░░] 40% sleep                  │
-│                                                      │
-│  root@github:~$ _                                    │
-└──────────────────────────────────────────────────────┘
-```
+<table>
+<tr>
+<td width="280" valign="top" align="center">
+  <img src="assets/avatar.svg" width="260" alt="avatar" />
+</td>
+<td valign="top">
+  <img src="assets/gitlog.svg" width="100%" alt="about" />
+</td>
+</tr>
+</table>
 
-## 🛠️ Tech Stack
+<!-- Want your real photo? Pixelate it (e.g. pixelit.github.io), save it as assets/pfp.png,
+     and swap the avatar.svg line above for: <img src="assets/pfp.png" width="240" style="border-radius:50%" /> -->
 
-```text
-  ╔═══════════════╦══════════════════════════════════╗
-  ║  Languages    ║  Dart · JavaScript · Python      ║
-  ║  Mobile       ║  Flutter · React Native          ║
-  ║  Backend      ║  Node.js · Firebase              ║
-  ║  Tools        ║  Git · VS Code · Figma           ║
-  ╚═══════════════╩══════════════════════════════════╝
-```
+<br/>
+
+### 🟥 stack &nbsp;`ls ~/stack | wc -l`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=dart,flutter,js,react,nodejs,python,firebase,git,figma,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=dart,flutter,js,ts,react,nodejs,python,firebase,postgres,docker,figma,git,vscode,html,css&perline=8&theme=dark" alt="stack" />
 
 </div>
 
-## 📊 GitHub Stats
+<br/>
+
+### 🟥 stats &nbsp;`gh api user --jq .stats`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=crishBit&show_icons=true&theme=radical&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crishBit&layout=compact&theme=radical&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=crishBit&show_icons=true&hide_border=false&border_color=FF2D3D&bg_color=0A0506&title_color=FF2D3D&text_color=F5E6E8&icon_color=FF2D3D&ring_color=FF2D3D&include_all_commits=true&count_private=true" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crishBit&layout=compact&hide_border=false&border_color=FF2D3D&bg_color=0A0506&title_color=FF2D3D&text_color=F5E6E8" alt="languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=crishBit&theme=radical&hide_border=true" />
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=crishBit&background=0A0506&border=FF2D3D&ring=FF2D3D&fire=FF2D3D&currStreakNum=FFFFFF&currStreakLabel=FF6B6B&sideNums=FFFFFF&sideLabels=FF6B6B&dates=9B4A50" alt="streak" />
 
 </div>
 
-## 🚀 What I'm Up To
+<br/>
 
-```text
-   ┌─────────────┐
-   │  ◉     ◉   │      🔭  Working on client apps
-   │     ▽       │      🌱  Always learning something new
-   │  ╰─────╯   │      💬  Ask me about app development
-   └──┬───────┬──┘      ⚡  Fun fact: I debug with print statements
-      │ ▓▓▓▓▓ │
-     ─┴───────┴─
-```
+### 🟥 activity &nbsp;`git log --since="1 month ago"`
 
-## 🐍 Contribution Snake
-
-<!-- Needs the Platane/snk GitHub Action. See setup notes in the chat. -->
 <div align="center">
-<img src="https://raw.githubusercontent.com/crishBit/crishBit/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=crishBit&bg_color=0A0506&color=FF6B6B&line=FF2D3D&point=FFFFFF&area=true&area_color=FF2D3D&hide_border=true&radius=10" alt="activity graph" width="100%" />
+
 </div>
 
-## 📫 Let's Connect
+<br/>
+
+### 🟥 contributions &nbsp;`snake --eat commits`
 
 <div align="center">
 
-<a href="mailto:shoutingu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://x.com/hycrish"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
+<!-- Needs the snake.yml workflow (see .github/workflows/snake.yml) -->
+<img src="https://raw.githubusercontent.com/crishBit/crishBit/output/github-contribution-grid-snake-red.svg" alt="snake" width="100%" />
+
+</div>
+
+<br/>
+
+### 🟥 projects &nbsp;`gh repo list --pinned`
+
+<!-- Replace REPO_ONE / REPO_TWO with your real repo names -->
+<div align="center">
+
+<a href="https://github.com/crishBit/REPO_ONE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=crishBit&repo=REPO_ONE&bg_color=0A0506&border_color=FF2D3D&title_color=FF2D3D&text_color=F5E6E8&icon_color=FF2D3D" alt="project one" /></a>
+<a href="https://github.com/crishBit/REPO_TWO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=crishBit&repo=REPO_TWO&bg_color=0A0506&border_color=FF2D3D&title_color=FF2D3D&text_color=F5E6E8&icon_color=FF2D3D" alt="project two" /></a>
+
+</div>
+
+<br/>
+
+### 🟥 contact &nbsp;`cat ~/.contact`
+
+<div align="center">
+
+<a href="mailto:shoutingu@gmail.com"><img src="https://img.shields.io/badge/mail-shoutingu%40gmail.com-FF2D3D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0506" /></a>
+<a href="https://x.com/hycrish"><img src="https://img.shields.io/badge/x-%40hycrish-FF2D3D?style=for-the-badge&logo=x&logoColor=white&labelColor=0A0506" /></a>
+<a href="https://github.com/crishBit"><img src="https://img.shields.io/badge/github-crishBit-FF2D3D?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0506" /></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=crishBit&color=00ff9c&style=flat-square&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=crishBit&label=PROFILE+VIEWS&color=ff2d3d&style=flat-square&labelColor=0a0506" alt="views" />
+
+<br/>
 
 ```text
-   >>> while alive: eat(); sleep(); code(); repeat()
+ >>> while alive: eat(); sleep(); code(); repeat()
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:00ff9c&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2D3D,100:3A0A12&height=120&section=footer" width="100%" />
 
 </div>
