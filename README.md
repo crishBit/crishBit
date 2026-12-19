@@ -13,16 +13,13 @@
 <table>
 <tr>
 <td width="280" valign="top" align="center">
-  <img src="assets/avatar.svg" width="260" alt="avatar" />
+  <img src="assets/avatar.gif" width="260" alt="avatar" />
 </td>
 <td valign="top">
   <img src="assets/gitlog.svg" width="100%" alt="about" />
 </td>
 </tr>
 </table>
-
-<!-- Want your real photo? Pixelate it (e.g. pixelit.github.io), save it as assets/pfp.png,
-     and swap the avatar.svg line above for: <img src="assets/pfp.png" width="240" style="border-radius:50%" /> -->
 
 <br/>
 

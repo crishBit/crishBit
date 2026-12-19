@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="270" viewBox="0 0 560 270" role="img" aria-label="git log about section">
+  <style>
+    .mono { font-family: 'Courier New', Consolas, monospace; }
+    .ln { opacity: 0; animation: reveal 10s infinite; }
+    @keyframes reveal {
+      0% { opacity: 0; transform: translateX(-10px); }
+      6% { opacity: 1; transform: translateX(0); }
+      88% { opacity: 1; transform: translateX(0); }
+      96%, 100% { opacity: 0; transform: translateX(0); }
+    }
+    .d1 { animation-delay: 0s; } .d2 { animation-delay: .7s; } .d3 { animation-delay: 1.4s; }
+    .d4 { animation-delay: 2.1s; } .d5 { animation-delay: 2.8s; }
+    .head { animation: pulse 1.4s infinite ease-in-out; transform-origin: 40px 78px; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .3; } }
+    .blink { animation: blink 1s infinite steps(1, end); }
+    @keyframes blink { 0%,50% { opacity: 1; } 51%,100% { opacity: 0; } }
+  </style>
+  <rect width="560" height="270" rx="10" fill="#0a0506"/>
+  <rect x="2" y="2" width="556" height="266" rx="9" fill="none" stroke="#ff2d3d" stroke-width="1.5"/>
+  <rect x="22" y="22" width="10" height="10" fill="#ff2d3d"/>
+  <text x="42" y="32" class="mono" font-size="16" fill="#ffffff">about</text>
+  <text x="104" y="32" class="mono" font-size="13" fill="#8f2430">git log --graph</text>
+  <rect class="blink" x="236" y="20" width="9" height="15" fill="#ff2d3d"/>
+  <line x1="40" y1="78" x2="40" y2="238" stroke="#ff2d3d" stroke-width="2"/>
+
+  <g class="ln d1">
+    <circle class="head" cx="40" cy="78" r="6" fill="#ff2d3d"/>
+    <text x="62" y="83" class="mono" font-size="13" fill="#ff8a8a">9a3f1c2</text>
+    <text x="134" y="83" class="mono" font-size="13" fill="#ff2d3d">(HEAD -&gt; main)</text>
+    <text x="254" y="83" class="mono" font-size="13" fill="#f5e6e8">shipping client apps</text>
+  </g>
+  <g class="ln d2">
+    <circle cx="40" cy="110" r="6" fill="#ff2d3d"/>
+    <text x="62" y="115" class="mono" font-size="13" fill="#ff8a8a">7be21d0</text>
+    <text x="134" y="115" class="mono" font-size="13" fill="#f5e6e8">turning ideas into apps people use</text>
+  </g>
+  <g class="ln d3">
+    <circle cx="40" cy="142" r="6" fill="#ff2d3d"/>
+    <text x="62" y="147" class="mono" font-size="13" fill="#ff8a8a">5c44a9e</text>
+    <text x="134" y="147" class="mono" font-size="13" fill="#f5e6e8">learning something new every week</text>
+  </g>
+  <g class="ln d4">
+    <circle cx="40" cy="174" r="6" fill="#ff2d3d"/>
+    <text x="62" y="179" class="mono" font-size="13" fill="#ff8a8a">31d08fb</text>
+    <text x="134" y="179" class="mono" font-size="13" fill="#f5e6e8">started freelancing, first client landed</text>
+  </g>
+  <g class="ln d5">
+    <circle cx="40" cy="238" r="6" fill="#ff2d3d"/>
+    <text x="62" y="243" class="mono" font-size="13" fill="#ff8a8a">0000001</text>
+    <text x="134" y="243" class="mono" font-size="13" fill="#f5e6e8">init: full stack app developer</text>
+  </g>
+</svg>
